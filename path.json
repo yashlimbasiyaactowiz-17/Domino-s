@@ -1,0 +1,13 @@
+{"path" : {
+        "Name_path" : "normalize-space(string(.//div[@class='media-body']//h2))",
+        "City_path" : "normalize-space(string(.//div[@class='media-body']//p[@class='city-main-sub-title']))",
+        "Brand_name_path" : "normalize-space(string(.//div[@class='media-body']//p[@class='city-main-sub-title']))",
+        "Full_address_path" : "normalize-space(string(.//div[@class='media-body']//p[@class='grey-text mb-0']))",
+        "Delivery_time_path" : "normalize-space(string(.//div[@class='media-body']//p[@class='red-text mb-0']))",
+        "Cost_path" : "normalize-space(string(.//div[contains(@class,'res-cost')]//span[contains(text(),'₹')]))",
+        "Hours_path" : "normalize-space(string(.//div[contains(@class,'res-timing')]//div[contains(@class,'search-grid-right-text')]))",
+        "Good_for_path" : "normalize-space(string(.//div[@class='clearfix mt-5']//p[@class='mb-0']))",
+        "Phone_number_path" : "normalize-space(string(.//div[contains(@class,'modal-body')]//p[@class='fontsize2 bold zred']))",
+        "Store_raw_url_path" : ".//a[contains(@href, '/store-location')]/@href",
+        "Menu_raw_url_path" : ".//a[contains(@href, '/menu')]/@href"
+    }}
